@@ -50,20 +50,20 @@ O sistema foi criado para resolver problemas no controle manual de participantes
 
 ## Tela Inicial
 
-![Tela Inicial](gitparty/assets/tela-inicial.png)
+![Tela Inicial](./assets/tela-inicial.png)
 
 ## Inscrições
 
-![Inscrições](gitparty/assets/modal-usuario.png)
+![Inscrições](./assets/modal-usuario.png)
 
 
 ## Cadastro de Evento
 
-![Cadastro Evento](gitparty/assets/modal-evento.png)
+![Cadastro Evento](./assets/modal-evento.png)
 
 ## Inscrições
 
-![Inscrições](gitparty/assets/modal-inscricao.png)
+![Inscrições](./assets/modal-inscricao.png)
 
 ---
 
